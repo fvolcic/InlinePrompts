@@ -4,6 +4,10 @@
 
 ## Installation
 
+```bash
+pip install inline-prompts
+```
+
 ## Examples
 
 ```python3

@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "inline_prompts"
-version = "0.1.0"
-description = "A Python package for inline prompts"
+version = "1.0.0"
+description = "A Python package for writing inline prompts in Python"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
 authors = [
-    { name = "Your Name", email = "your.email@example.com" }
+    { name = "Franklin Volcic" }
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -32,9 +32,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourusername/inline_prompts"
-Repository = "https://github.com/yourusername/inline_prompts"
-Issues = "https://github.com/yourusername/inline_prompts/issues"
+Homepage = "https://github.com/fvolcic/InlinePrompts"
+Repository = "https://github.com/fvolcic/InlinePrompts.git"
+Issues = "https://github.com/fvolcic/InlinePrompts/issues"
 
 [tool.hatch.build.targets.sdist]
 include = [

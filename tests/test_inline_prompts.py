@@ -5,7 +5,7 @@ import inline_prompts
 
 def test_version():
     """Test that version is defined."""
-    assert inline_prompts.__version__ == "0.1.0"
+    assert inline_prompts.__version__ == "1.0.0"
 
 def test_simple_inline_prompt():
     """Test simple inline prompt"""

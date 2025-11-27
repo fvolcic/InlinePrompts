@@ -1,29 +1,44 @@
-# inline_prompts
+# Inline Prompts
 
-A Python package for inline prompts.
+`Inline Prompts` allows you to write better inline prompts in your python programs.
 
 ## Installation
 
-```bash
-pip install inline_prompts
+## Examples
+
+```python3
+from inline_prompts import inline_prompt as ip
+
+def get_system_prompt():
+    prompt = ip("""
+        Without the Inline Prompts package,
+        prompts written like this would
+        have a leading newline,
+        and spacing at the start of each newline.
+        Inline prompts abstracts that behavior away.
+    """)
+
+    return prompt
+
+print(get_system_prompt())
 ```
 
-## Development
-
-Install development dependencies:
-
+Results in
 ```bash
-pip install -e ".[dev]"
+Without the Inline Prompts package,
+prompts written like this would
+have a leading newline,
+and spacing at the start of each newline.
+Inline prompts abstracts that behavior away.
 ```
 
-Run tests:
+Without inline prompts, you would get
+```python3
 
-```bash
-pytest
+        Without the Inline Prompts package,
+        prompts written like this would
+        have a leading newline,
+        and spacing at the start of each newline.
+        Inline prompts abstracts that behavior away.
 ```
 
-Run tests with coverage:
-
-```bash
-pytest --cov
-```
